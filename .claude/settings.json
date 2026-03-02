@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(bash .specify/scripts/bash/create-new-feature.sh --json --short-name \"bootstrap-monorepo\" \"Initialize Trackit monorepo departments with empty starter projects and core configuration layers\")",
+      "Bash(bash .specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(bash .specify/scripts/bash/update-agent-context.sh claude)",
+      "Bash(bash .specify/scripts/bash/check-prerequisites.sh --json)",
+      "Bash(bash .specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks)",
+      "Bash(chmod:*)",
+      "Bash(bash -n /Users/jj/Development/speckit_projects/test/bootstrap.sh)",
+      "Bash(bash bootstrap.sh --help)",
+      "Bash(bash bootstrap.sh --dry-run --skip-mobile)",
+      "Bash(echo:*)",
+      "Bash(bash bootstrap.sh:*)"
+    ]
+  }
+}

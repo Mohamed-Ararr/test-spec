@@ -1,0 +1,41 @@
+# ============================================================
+# Trackit Monorepo — Root .gitignore
+# Department-level .gitignore files handle their own patterns.
+# This file covers root-level and cross-cutting concerns.
+# ============================================================
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment files (root-level, if any)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Department node_modules (also covered by per-dept .gitignore)
+backend/node_modules/
+frontend/node_modules/
+
+# Department build outputs
+backend/dist/
+frontend/dist/
+frontend/build/
+
+# Flutter build outputs
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# Spec workflow — keep spec files; ignore any generated artifacts
+specs/**/*.tmp
