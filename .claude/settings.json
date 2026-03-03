@@ -12,7 +12,16 @@
       "Bash(bash bootstrap.sh --help)",
       "Bash(bash bootstrap.sh --dry-run --skip-mobile)",
       "Bash(echo:*)",
-      "Bash(bash bootstrap.sh:*)"
+      "Bash(bash bootstrap.sh:*)",
+      "Bash(bash .specify/scripts/bash/create-new-feature.sh --json --short-name \"task-mgmt-backend\" \"Task Management Core Backend Feature\")",
+      "Bash(.specify/scripts/bash/setup-plan.sh:*)",
+      "Bash(ls:*)",
+      "Bash(git -C /Users/jj/Development/speckit_projects/test log --oneline)",
+      "Bash(git -C /Users/jj/Development/speckit_projects/test show:*)",
+      "Bash(du:*)",
+      "Bash(.specify/scripts/bash/update-agent-context.sh:*)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh:*)",
+      "Bash(node -e:*)"
     ]
   }
 }
